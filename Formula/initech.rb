@@ -5,21 +5,21 @@
 class Initech < Formula
   desc "Bootstrap and manage multi-agent development projects"
   homepage "https://github.com/nmelo/initech"
-  version "3.4.0"
+  version "3.4.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nmelo/initech/releases/download/v3.4.0/initech_darwin_amd64.tar.gz"
-      sha256 "7a5fa4d6e5f59c89a11efd2b30fdbccd8108873c12452f782d2f39f222ea7441"
+      url "https://github.com/nmelo/initech/releases/download/v3.4.1/initech_darwin_amd64.tar.gz"
+      sha256 "926e8a569481ede94a21c591d5afd663d335e5279c03f799651506242b4aef8c"
 
       define_method(:install) do
         bin.install "initech"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nmelo/initech/releases/download/v3.4.0/initech_darwin_arm64.tar.gz"
-      sha256 "776f1458daf176c53e8c6d772d2147072ee8e90247fb7b27ee4eb087ff113163"
+      url "https://github.com/nmelo/initech/releases/download/v3.4.1/initech_darwin_arm64.tar.gz"
+      sha256 "b781b08e40868644feb8ca8f6b11569fabac2416800530192c3c15df70b084ae"
 
       define_method(:install) do
         bin.install "initech"
@@ -29,15 +29,15 @@ class Initech < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nmelo/initech/releases/download/v3.4.0/initech_linux_amd64.tar.gz"
-      sha256 "5a9593ecefebd2f4fd289637f9dd6aec6635050aa67b2efc55594540736ce26f"
+      url "https://github.com/nmelo/initech/releases/download/v3.4.1/initech_linux_amd64.tar.gz"
+      sha256 "d79debcf96c32d78007456f382a3d4cc8550b7464a029a349c4e04c42cc157d3"
       define_method(:install) do
         bin.install "initech"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nmelo/initech/releases/download/v3.4.0/initech_linux_arm64.tar.gz"
-      sha256 "42bfd41c912d9f8102eee2ec3b53e054459cefbb6864d3b113aab1275170d534"
+      url "https://github.com/nmelo/initech/releases/download/v3.4.1/initech_linux_arm64.tar.gz"
+      sha256 "28d7e51afd9f2fc0065d2e488f6fa68a5ace56b84884ce18bb05fa398407602e"
       define_method(:install) do
         bin.install "initech"
       end
